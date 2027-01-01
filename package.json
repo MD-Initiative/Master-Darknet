@@ -10,11 +10,11 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.10",
-    "@astrojs/mdx": "^8.1.6",
-    "@astrojs/sitemap": "^3.7.6",
-    "@astrojs/starlight": "^0.43.1",
-    "astro": "^7.4.13",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.8",
     "astro-robots": "^2.3.1",
     "astro-seo": "^1.1.0",
     "katex": "^0.17.0",

@@ -9,8 +9,8 @@ import remarkMath from "remark-math";
 import rehypeKatex from "rehype-katex";
 
 export default defineConfig({
-  site: 'https://yottajunaid.github.io',
-  base: '/Master-Darknet/',
+  site: 'https://masterdarknet.com',
+  // base: '/',
 
   markdown: {
     remarkPlugins: [remarkMath],
@@ -33,7 +33,7 @@ export default defineConfig({
       {
         icon: 'github',
         label: 'GitHub',
-        href: 'https://github.com/yottajunaid/Master-Darknet',
+        href: 'https://github.com/MD-Initiative/Master-Darknet',
       },
     ],
 
@@ -66,7 +66,7 @@ export default defineConfig({
         tag: 'meta',
         attrs: {
           property: 'og:image',
-          content: 'https://yottajunaid.github.io/Master-Darknet/og.png',
+          content: 'https://masterdarknet.com/og.png',
         },
       },
 
@@ -98,7 +98,7 @@ export default defineConfig({
         tag: 'meta',
         attrs: {
           name: 'twitter:image',
-          content: 'https://yottajunaid.github.io/Master-Darknet/og.png',
+          content: 'https://masterdarknet.com/og.png',
         },
       },
       {
@@ -106,7 +106,7 @@ export default defineConfig({
         attrs: {
           rel: 'icon',
           type: 'image/png',
-          href: '/Master-Darknet/favicon-96x96.png',
+          href: '/favicon-96x96.png',
           sizes: '96x96',
         },
       },
@@ -116,7 +116,7 @@ export default defineConfig({
         attrs: {
           rel: 'icon',
           type: 'image/svg+xml',
-          href: '/Master-Darknet/favicon.svg',
+          href: '/favicon.svg',
         },
       },
 
@@ -124,7 +124,7 @@ export default defineConfig({
         tag: 'link',
         attrs: {
           rel: 'shortcut icon',
-          href: '/Master-Darknet/favicon.ico',
+          href: '/favicon.ico',
         },
       },
 
@@ -133,7 +133,7 @@ export default defineConfig({
         attrs: {
           rel: 'apple-touch-icon',
           sizes: '180x180',
-          href: '/Master-Darknet/apple-touch-icon.png',
+          href: '/apple-touch-icon.png',
         },
       },
 
@@ -141,7 +141,7 @@ export default defineConfig({
         tag: 'link',
         attrs: {
           rel: 'manifest',
-          href: '/Master-Darknet/site.webmanifest',
+          href: '/site.webmanifest',
         },
       },
 
@@ -155,7 +155,7 @@ export default defineConfig({
       {
         tag: "script",
         attrs: {
-          src: "/Master-Darknet/ga.js"
+          src: "/ga.js"
         }
       },
       {
